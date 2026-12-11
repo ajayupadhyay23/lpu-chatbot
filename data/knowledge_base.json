@@ -1,0 +1,295 @@
+{
+  "_note": "SAMPLE DATA – verify on lpu.in. All dates, figures, and eligibility criteria are representative for academic demonstration.",
+  "university": {
+    "name": "Lovely Professional University (LPU)",
+    "location": "Jalandhar - Delhi G.T. Road, Phagwara, Punjab 144411",
+    "accreditation": "NAAC A++ Grade, UGC recognized, NIRF top ranked university in India",
+    "campus_size": "600+ Acres",
+    "students": "30,000+ students from 50+ countries"
+  },
+  "programmes": [
+    {
+      "code": "btech_cse",
+      "name": "B.Tech Computer Science and Engineering",
+      "aliases": ["btech cse", "cse", "computer science", "b.tech cse", "b tech computer science", "comp science", "software engineering"],
+      "duration": "4 Years (8 Semesters)",
+      "eligibility": "Pass with 60% aggregate in 10+2 with Physics, Mathematics & English + LPUNEST or JEE Main.",
+      "annual_fee": "Rs 2,40,000 per year (Rs 1,20,000 per semester)",
+      "seats": 1200,
+      "curriculum_highlights": "AI, Cloud Computing, Full-Stack Development, Cyber Security specializations.",
+      "_sample": false
+    },
+    {
+      "code": "btech_ece",
+      "name": "B.Tech Electronics and Communication Engineering",
+      "aliases": ["btech ece", "ece", "electronics", "b.tech ece", "b tech electronics"],
+      "duration": "4 Years (8 Semesters)",
+      "eligibility": "Pass with 60% aggregate in 10+2 with Physics, Mathematics & English + LPUNEST.",
+      "annual_fee": "Rs 2,10,000 per year (Rs 1,05,000 per semester)",
+      "seats": 300,
+      "curriculum_highlights": "VLSI Design, Embedded Systems, IoT, Robotics.",
+      "_sample": false
+    },
+    {
+      "code": "btech_mech",
+      "name": "B.Tech Mechanical Engineering",
+      "aliases": ["btech mechanical", "btech mech", "mechanical", "b.tech mechanical"],
+      "duration": "4 Years (8 Semesters)",
+      "eligibility": "Pass with 55% aggregate in 10+2 with Physics, Mathematics & English + LPUNEST.",
+      "annual_fee": "Rs 1,90,000 per year (Rs 95,000 per semester)",
+      "seats": 240,
+      "curriculum_highlights": "Automotive Engineering, Mechatronics, 3D Printing CAD/CAM.",
+      "_sample": false
+    },
+    {
+      "code": "btech_civil",
+      "name": "B.Tech Civil Engineering",
+      "aliases": ["btech civil", "civil", "civil engineering", "b.tech civil"],
+      "duration": "4 Years (8 Semesters)",
+      "eligibility": "Pass with 55% aggregate in 10+2 with Physics, Mathematics & English + LPUNEST.",
+      "annual_fee": "Rs 1,80,000 per year (Rs 90,000 per semester)",
+      "seats": 180,
+      "curriculum_highlights": "Smart Cities, Structural Analysis, Geotechnical & BIM modeling.",
+      "_sample": false
+    },
+    {
+      "code": "bca",
+      "name": "Bachelor of Computer Applications (BCA)",
+      "aliases": ["bca", "bachelor of computer applications"],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility": "Pass with 50% aggregate in 10+2 with English or equivalent.",
+      "annual_fee": "Rs 1,60,000 per year (Rs 80,000 per semester)",
+      "seats": 360,
+      "curriculum_highlights": "Web Programming, Python, Database Systems, Mobile App Dev.",
+      "_sample": false
+    },
+    {
+      "code": "bba",
+      "name": "Bachelor of Business Administration (BBA)",
+      "aliases": ["bba", "bachelor of business administration"],
+      "duration": "3 Years (6 Semesters)",
+      "eligibility": "Pass with 50% aggregate in 10+2 with English.",
+      "annual_fee": "Rs 1,70,000 per year (Rs 85,000 per semester)",
+      "seats": 400,
+      "curriculum_highlights": "Marketing, FinTech, Human Resources, Entrepreneurship.",
+      "_sample": false
+    },
+    {
+      "code": "bsc",
+      "name": "B.Sc (Hons) in Computer Science / IT / Agriculture",
+      "aliases": ["bsc", "b.sc", "bachelor of science", "bsc agriculture"],
+      "duration": "3 to 4 Years",
+      "eligibility": "Pass with 55% aggregate in 10+2 with Science stream.",
+      "annual_fee": "Rs 1,50,000 per year (Rs 75,000 per semester)",
+      "seats": 250,
+      "curriculum_highlights": "Practical labs, Agronomy/Data analytics options, Research project.",
+      "_sample": false
+    },
+    {
+      "code": "mba",
+      "name": "Master of Business Administration (MBA)",
+      "aliases": ["mba", "master of business administration"],
+      "duration": "2 Years (4 Semesters)",
+      "eligibility": "Pass with 55% aggregate in Bachelor's degree + LPUNEST / CAT / MAT / XAT + Interview.",
+      "annual_fee": "Rs 3,80,000 per year (Rs 1,90,000 per semester)",
+      "seats": 480,
+      "curriculum_highlights": "Dual Specialization, Global Immersion, Case-study pedagogy.",
+      "_sample": false
+    },
+    {
+      "code": "mca",
+      "name": "Master of Computer Applications (MCA)",
+      "aliases": ["mca", "master of computer applications"],
+      "duration": "2 Years (4 Semesters)",
+      "eligibility": "Pass with 60% aggregate in BCA / B.Sc (CS/IT) or equivalent with Mathematics.",
+      "annual_fee": "Rs 2,00,000 per year (Rs 1,00,000 per semester)",
+      "seats": 180,
+      "curriculum_highlights": "Cloud Architecture, Advanced Algorithms, Enterprise Software.",
+      "_sample": false
+    },
+    {
+      "code": "mtech",
+      "name": "Master of Technology (M.Tech)",
+      "aliases": ["mtech", "m.tech", "master of technology"],
+      "duration": "2 Years (4 Semesters)",
+      "eligibility": "Pass with 60% aggregate in B.Tech / B.E. in relevant branch + GATE / LPUNEST.",
+      "annual_fee": "Rs 2,10,000 per year (Rs 1,05,000 per semester)",
+      "seats": 120,
+      "curriculum_highlights": "Research thesis, high-performance computing labs, industry co-ops.",
+      "_sample": false
+    }
+  ],
+  "entrance_exam": {
+    "name": "LPUNEST (Lovely Professional University National Entrance and Scholarship Test)",
+    "description": "National level examination acting both as an entrance assessment and a scholarship test for admissions.",
+    "modes": ["Center Based Test (CBT)", "Remotely Proctored Online Exam from Home"],
+    "other_accepted_exams": ["JEE Main (for B.Tech)", "CUET (UG & PG)", "CAT / MAT / XAT (for MBA)", "GATE (for M.Tech)", "NATA (for Architecture)"],
+    "slot_booking": "Candidates can self-select their exam date, shift timing, and venue online at lpu.in.",
+    "application_fee": "Rs 1,000 for Boys (soft copy kit Rs 500) and Rs 500 for Girls.",
+    "syllabus": "11th & 12th PCM for B.Tech; General Aptitude & Logical Reasoning for other UG/PG courses.",
+    "_sample": false
+  },
+  "scholarships": {
+    "slabs": [
+      {
+        "category": "LPUNEST Phase-1 / 95%+ in 10+2 or Graduation / 95+ percentile in JEE",
+        "benefit": "Up to 50% tuition fee waiver per semester"
+      },
+      {
+        "category": "LPUNEST Phase-2 / 90% - 94.9% in Qualifying Exam / 90-94.9 percentile in JEE",
+        "benefit": "Up to 40% tuition fee waiver per semester"
+      },
+      {
+        "category": "LPUNEST Phase-3 / 80% - 89.9% in Qualifying Exam",
+        "benefit": "Up to 30% tuition fee waiver per semester"
+      }
+    ],
+    "special_schemes": [
+      {
+        "name": "Sports & Cultural Merit Scholarship",
+        "criteria": "Medal winners or national/international representations in recognized sports or cultural championships.",
+        "benefit": "Up to 100% scholarship on tuition and complimentary hostel room."
+      },
+      {
+        "name": "Defense & CAPF Personnel Ward Scholarship",
+        "criteria": "Wards of serving or retired defense, paramilitary, and police personnel.",
+        "benefit": "20% fee waiver across all academic semesters."
+      },
+      {
+        "name": "Single Girl Child & Divyang (PWD) Scholarship",
+        "criteria": "Single girl child in the family, or students with 40%+ benchmark disability.",
+        "benefit": "Additional 10% to 25% grant per semester."
+      },
+      {
+        "name": "COVID/Orphan & Need-Based Financial Aid",
+        "criteria": "Economically disadvantaged students or students who lost primary earning parents.",
+        "benefit": "Tailored tuition assistance evaluated by university welfare board."
+      }
+    ],
+    "_sample": false
+  },
+  "hostel": {
+    "overview": "Separate gated residential complexes for boys and girls with 24x7 security, turnstile biometric entry, Wi-Fi, and medical dispensary.",
+    "boys": {
+      "options": [
+        {"type": "Standard 4-Seater (Non-AC)", "fee": "Rs 80,000 / year"},
+        {"type": "3-Seater (Non-AC)", "fee": "Rs 90,000 / year"},
+        {"type": "2-Seater (Non-AC)", "fee": "Rs 1,05,000 / year"},
+        {"type": "3-Seater (Air Conditioned)", "fee": "Rs 1,20,000 / year"},
+        {"type": "2-Seater (Air Conditioned)", "fee": "Rs 1,40,000 / year"},
+        {"type": "1-Seater / Apartment (AC)", "fee": "Rs 1,90,000 / year"}
+      ]
+    },
+    "girls": {
+      "options": [
+        {"type": "Standard 4-Seater (Non-AC)", "fee": "Rs 80,000 / year"},
+        {"type": "3-Seater (Non-AC)", "fee": "Rs 90,000 / year"},
+        {"type": "2-Seater (Non-AC)", "fee": "Rs 1,05,000 / year"},
+        {"type": "3-Seater (Air Conditioned)", "fee": "Rs 1,20,000 / year"},
+        {"type": "2-Seater (Air Conditioned)", "fee": "Rs 1,40,000 / year"},
+        {"type": "1-Seater / Apartment (AC)", "fee": "Rs 1,90,000 / year"}
+      ]
+    },
+    "mess_plans": {
+      "standard_mess": "Rs 40,000 / year (4 nutritious vegetarian meals daily with South Indian & North Indian counters)",
+      "ala_carte": "Food courts, UniMall restaurants, and multi-cuisine cafeterias with cashless student smart card."
+    },
+    "laundry": "Automated commercial laundromats (wash & dry) available in hostel blocks included in residential package or on coupon model.",
+    "curfew": "Hostel turnstile curfew is 7:30 PM (summer) and 7:00 PM (winter) for student safety with biometric SMS alerts to parents.",
+    "rules": "Smoking, alcohol, drugs, weapons, and ragging strictly prohibited with zero-tolerance policy resulting in immediate expulsion.",
+    "_sample": false
+  },
+  "documents_required": [
+    "10th Marksheet & Passing Certificate (for Date of Birth proof)",
+    "12th Marksheet & Passing Certificate (for UG programmes)",
+    "Graduation Marksheets & Degree Certificate (for PG programmes)",
+    "Valid Entrance Exam Score Card (LPUNEST / JEE / CUET / CAT / GATE)",
+    "Aadhaar Card or Passport (Government Photo ID)",
+    "Character Certificate from Head of last attended Institution",
+    "Transfer Certificate (TC) & Migration Certificate (Original)",
+    "Recent Passport Sized Photographs (8 copies with white background)",
+    "Category / Caste / Disability Certificate (if seeking reservation or fee concession)",
+    "Anti-Ragging Undertakings signed by Student & Parent"
+  ],
+  "admission_process": [
+    "Step 1 - Registration: Sign up on the official LPU portal (admission.lpu.in) with basic email and phone.",
+    "Step 2 - Apply for LPUNEST: Pay application kit fee, choose test slot or opt for direct admission via national entrance tests.",
+    "Step 3 - Result & Scholarship Allotment: Check your qualifying bracket and scholarship percentage on your dashboard.",
+    "Step 4 - Seat Booking: Deposit initial registration/provisional seat booking fee of Rs 10,000 online.",
+    "Step 5 - Document Upload: Upload scanned copies of qualifying transcripts, photo, and ID proof for online verification.",
+    "Step 6 - Balance Fee Payment & Induction: Complete payment before the term deadline and attend the grand University Freshmen Induction."
+  ],
+  "admission_deadline": {
+    "current_session": "Academic Session 2026-2027",
+    "phase_1_deadline": "31 May 2026 (Highest scholarship bracket)",
+    "phase_2_deadline": "30 June 2026 (Standard admission intake)",
+    "last_date_for_seat_confirmation": "15 July 2026 (Subject to seat availability)",
+    "classes_commencement": "August 2026",
+    "_sample": true
+  },
+  "placements": {
+    "overview": "Over 1,000+ top multinational and Fortune 500 recruiters visit LPU annually.",
+    "highest_package": "Rs 3 Crore / annum (International) and Rs 64 LPA (Domestic).",
+    "average_package": "Rs 7.5 to 10 LPA for B.Tech CSE and Management graduates.",
+    "top_recruiters": ["Google", "Microsoft", "Amazon", "Cognizant", "Capgemini", "Infosys", "Cisco", "Bosch", "Texas Instruments", "Palo Alto Networks"],
+    "internships": "Students receive industry internships from 3rd year with monthly stipends up to Rs 1.5 Lakh.",
+    "_sample": false
+  },
+  "campus_facilities": {
+    "unimall": "A 5-floor shopping and recreational complex inside campus with lifestyle stores, banks, salon, food court, and bowling alley.",
+    "sports": "Olympic-grade indoor sports arena, badminton courts, squash, all-weather heated swimming pool, 400m athletic track.",
+    "hospital": "UniHospital: a 24x7 multi-speciality medical facility with resident doctors, ambulances, and pharmacy inside campus.",
+    "library": "Central Library holding 1.5+ million physical books, RFID automated borrowing, and access to IEEE/Springer digital journals.",
+    "connectivity": "Complete Wi-Fi coverage across academic blocks and hostels, student shuttle e-rickshaws, and in-campus bank branches with ATMs.",
+    "_sample": false
+  },
+  "transport": {
+    "overview": "LPU operates a dedicated fleet of 300+ AC/Non-AC buses covering Jalandhar, Phagwara, Ludhiana, Amritsar, Hoshiarpur, and nearby cities.",
+    "routes": "Regular daily pick-up and drop routes timed with academic class schedules.",
+    "annual_fee": "Rs 34,000 to Rs 48,000 per year depending on commuting distance.",
+    "day_scholar_pass": "Smart card RFID pass issued at the Transport Division counter.",
+    "_sample": true
+  },
+  "refund_policy": {
+    "overview": "LPU follows UGC statutory guidelines on fee refund for student withdrawals.",
+    "slabs": [
+      "100% refund (less max Rs 1,000 processing fee) if withdrawal request is received 15 days or more before the formal start of classes.",
+      "90% refund if received less than 15 days before formal start of classes.",
+      "80% refund if received within 15 days after formal start of classes.",
+      "50% refund if received between 16 and 30 days after formal start of classes.",
+      "0% refund if received more than 30 days after formal start of classes."
+    ],
+    "process": "Online withdrawal request submitted through student portal (UMS); refund disbursed via NEFT directly to registered parent bank account.",
+    "_sample": true
+  },
+  "international_students": {
+    "overview": "Over 3,000 international students from 50+ countries study at LPU with dedicated International Student Affairs Division.",
+    "english_requirement": "Proof of English proficiency (IELTS/TOEFL or English medium education certificate).",
+    "visa_support": "University issues official Bonafide and Acceptance Letter for Indian Student Visa and coordinates local FRRO registration.",
+    "hostel": "Dedicated international student floors with international meal plans.",
+    "_sample": false
+  },
+  "lateral_entry": {
+    "overview": "Direct admission into 2nd year (3rd semester) for diploma holders or B.Sc graduates in engineering/IT branches.",
+    "programmes": ["B.Tech (Lateral Entry)", "BCA (Lateral Entry)", "BBA (Lateral Entry)"],
+    "eligibility": "Pass with min 60% aggregate in 3-year Diploma in Engineering or relevant discipline.",
+    "duration": "3 Years for B.Tech LE instead of 4 Years.",
+    "_sample": false
+  },
+  "attendance_rules": {
+    "overview": "LPU emphasizes continuous classroom engagement with biometric and mobile-app based attendance tracking.",
+    "mandatory_percentage": "Minimum 75% attendance aggregate is compulsory in each course to appear for End-Term Examinations.",
+    "medical_relaxation": "Up to 10% relaxation (lowering to 65%) permitted solely on verified hospitalization/medical certificate approved by Dean.",
+    "consequence": "Students falling below 75% are debarred (Term Incomplete) and must repeat the course.",
+    "_sample": false
+  },
+  "contact": {
+    "phone": "+91-1822-300360, +91-1822-285555",
+    "toll_free": "1800 102 4430",
+    "email": "admissions@lpu.in, info@lpu.in",
+    "website": "https://www.lpu.in",
+    "address": "Lovely Professional University, Jalandhar-Delhi G.T. Road, Phagwara, Punjab, India - 144411",
+    "working_hours": "Monday to Saturday, 9:00 AM to 5:30 PM IST",
+    "_sample": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "greetings": {
+    "patterns": ["hello", "hi", "hey", "hola", "namaste", "greetings", "good morning", "good afternoon", "good evening", "whats up"],
+    "response": "Hello and welcome to Lovely Professional University (LPU) Admission & Helpdesk! I can assist you with courses, fees, scholarships, hostel life, placements, and LPUNEST 2026. What would you like to explore today?",
+    "chips": ["Programmes Offered", "Fee Structure", "Hostel Details", "LPUNEST Exam", "Scholarships"]
+  },
+  "how_are_you": {
+    "patterns": ["how are you", "how are u", "how r u", "how are you doing", "how do you do", "sab theek"],
+    "response": "I am doing great and excited to help you with your Lovely Professional University admissions and campus inquiries! What course or facility would you like to know about?",
+    "chips": ["B.Tech CSE Fees", "Hostel Facilities", "Scholarship Slabs", "Admission Process"]
+  },
+  "who_made_you": {
+    "patterns": ["who made you", "who created you", "who is your developer", "who built you", "are you ai", "are you a bot"],
+    "response": "I am LPU Helpdesk 3D, a symbolic rule-based conversational AI developed to provide deterministic, accurate, and instant admission assistance for Lovely Professional University.",
+    "chips": ["Programmes Offered", "LPUNEST Details", "Fee Structure", "Contact Admissions"]
+  },
+  "jokes": {
+    "patterns": ["tell me a joke", "joke", "make me laugh", "say something funny"],
+    "response": "Why do computer science students at LPU love coffee? Because it helps them avoid Java exceptions while coding their dreams! Speaking of courses, would you like to see our B.Tech CSE details or placement records?",
+    "chips": ["B.Tech CSE", "Placements", "Campus Life", "Fee Structure"]
+  },
+  "abuse": {
+    "patterns": ["stupid", "idiot", "dumb", "fool", "nonsense", "shut up", "hate you", "bad bot"],
+    "response": "I am here to assist you politely with official academic information for Lovely Professional University. Let us focus on helping you with admissions, fees, hostel, or eligibility criteria.",
+    "chips": ["Programmes Offered", "Fee Structure", "Hostel Rooms", "Contact Helpline"]
+  },
+  "general_out_of_scope": {
+    "patterns": ["weather", "cricket score", "movie", "song", "recipe", "pizza", "bitcoin", "politics", "president"],
+    "response": "While I enjoy discussing varied topics, my core specialty is Lovely Professional University admissions, academic courses, campus amenities, and scholarship assistance. Let me know which university topic I can help you with!",
+    "chips": ["Programmes Offered", "Fee Structure", "Hostel Facilities", "Scholarships", "Contact Helpline"]
+  }
+}

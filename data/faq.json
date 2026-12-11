@@ -1,0 +1,2754 @@
+[
+  {
+    "id": "faq_prog_01",
+    "question": "What is B.Tech CSE duration and curriculum?",
+    "keywords": [
+      "btech",
+      "cse",
+      "curriculum",
+      "syllabus",
+      "duration"
+    ],
+    "synonyms": [
+      "computer science",
+      "b.tech",
+      "cs"
+    ],
+    "answer": "B.Tech CSE at LPU is a 4-year (8 semesters) programme focusing on AI, Cloud Computing, Cyber Security, Full-Stack Development, and Data Science.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_02",
+    "question": "What is the fee for B.Tech CSE?",
+    "keywords": [
+      "btech",
+      "cse",
+      "fee",
+      "cost",
+      "annual"
+    ],
+    "synonyms": [
+      "fees",
+      "computer science",
+      "kharcha",
+      "charges"
+    ],
+    "answer": "The standard fee for B.Tech CSE is Rs 2,40,000 per year (Rs 1,20,000 per semester), before applicable scholarships up to 50%.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_03",
+    "question": "What is eligibility for B.Tech CSE?",
+    "keywords": [
+      "btech",
+      "cse",
+      "eligibility",
+      "marks",
+      "cutoff"
+    ],
+    "synonyms": [
+      "percentage",
+      "criteria",
+      "requirements",
+      "pcm"
+    ],
+    "answer": "B.Tech CSE requires 60% aggregate in 10+2 with Physics, Mathematics, and English, plus qualifying LPUNEST or JEE Main.",
+    "category": "Eligibility",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_04",
+    "question": "What are the details for BCA at LPU?",
+    "keywords": [
+      "bca",
+      "duration",
+      "fee",
+      "course"
+    ],
+    "synonyms": [
+      "bachelor of computer applications"
+    ],
+    "answer": "BCA is a 3-year programme with an annual fee of Rs 1,60,000. It requires 50% in 10+2 with English.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_05",
+    "question": "What is the fee and duration for BBA?",
+    "keywords": [
+      "bba",
+      "fee",
+      "duration",
+      "cost"
+    ],
+    "synonyms": [
+      "bachelor of business administration"
+    ],
+    "answer": "BBA is a 3-year (6 semesters) degree costing Rs 1,70,000 per year. Eligibility is 50% aggregate in 10+2 with English.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_06",
+    "question": "What is MBA fees and admission criteria?",
+    "keywords": [
+      "mba",
+      "fee",
+      "eligibility",
+      "cost"
+    ],
+    "synonyms": [
+      "master of business administration",
+      "cat",
+      "mat"
+    ],
+    "answer": "MBA at LPU is a 2-year programme with an annual fee of Rs 3,80,000. Requires 55% in Graduation + LPUNEST/CAT/MAT/XAT score + Interview.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_07",
+    "question": "Can I study MCA without BCA?",
+    "keywords": [
+      "mca",
+      "bca",
+      "eligibility",
+      "non-bca"
+    ],
+    "synonyms": [
+      "maths",
+      "graduation"
+    ],
+    "answer": "Yes, students with B.Sc, B.Com, or B.A. who had Mathematics at 10+2 or Graduation level with 60% can pursue the 2-year MCA programme.",
+    "category": "Eligibility",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_08",
+    "question": "What is B.Sc Agriculture accreditation at LPU?",
+    "keywords": [
+      "bsc",
+      "agriculture",
+      "icar",
+      "accreditation"
+    ],
+    "synonyms": [
+      "agri",
+      "farming"
+    ],
+    "answer": "LPU's B.Sc (Hons.) Agriculture is ICAR (Indian Council of Agricultural Research) accredited with 100+ acres of agricultural research land.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_09",
+    "question": "What is the annual fee for B.Tech Mechanical?",
+    "keywords": [
+      "btech",
+      "mechanical",
+      "fee",
+      "mech"
+    ],
+    "synonyms": [
+      "charges",
+      "tuition",
+      "cost"
+    ],
+    "answer": "Annual fee for B.Tech Mechanical Engineering is Rs 1,90,000 (Rs 95,000 per semester) before scholarships.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_10",
+    "question": "What are B.Tech Civil Engineering details?",
+    "keywords": [
+      "btech",
+      "civil",
+      "fee",
+      "seats"
+    ],
+    "synonyms": [
+      "civil engineering",
+      "construction"
+    ],
+    "answer": "B.Tech Civil Engineering has 180 seats, costs Rs 1,80,000 annually, and requires 55% aggregate in 10+2 PCM + LPUNEST.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_11",
+    "question": "Does LPU offer M.Tech programmes?",
+    "keywords": [
+      "mtech",
+      "postgraduate",
+      "gate",
+      "fee"
+    ],
+    "synonyms": [
+      "master of technology",
+      "m.tech"
+    ],
+    "answer": "Yes, LPU offers M.Tech across CSE, VLSI, Structural, and Thermal engineering for 2 years with annual fee Rs 2,10,000.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_12",
+    "question": "Does LPU offer Law programmes like BA LLB?",
+    "keywords": [
+      "law",
+      "llb",
+      "ballb",
+      "bar"
+    ],
+    "synonyms": [
+      "bar council",
+      "legal"
+    ],
+    "answer": "Yes, LPU School of Law offers BCI-approved BA LLB (Hons), BBA LLB (Hons), and 3-year LLB with clinical moot court exposure.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_13",
+    "question": "Are Pharmacy courses PCI approved at LPU?",
+    "keywords": [
+      "pharmacy",
+      "bpharm",
+      "pci",
+      "approval"
+    ],
+    "synonyms": [
+      "b.pharm",
+      "pharmacist"
+    ],
+    "answer": "Yes, B.Pharm and M.Pharm programmes at LPU are approved by the Pharmacy Council of India (PCI) with modern pharmacology labs.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_14",
+    "question": "Does LPU offer Architecture B.Arch?",
+    "keywords": [
+      "architecture",
+      "barch",
+      "nata",
+      "coa"
+    ],
+    "synonyms": [
+      "council of architecture",
+      "b.arch"
+    ],
+    "answer": "Yes, LPU offers Council of Architecture (COA) approved 5-year B.Arch requiring qualifying NATA or JEE Main Paper 2 score.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_prog_15",
+    "question": "Are Hotel Management programmes available?",
+    "keywords": [
+      "hotel",
+      "management",
+      "hospitality",
+      "bhmct"
+    ],
+    "synonyms": [
+      "culinary",
+      "tourism"
+    ],
+    "answer": "Yes, LPU offers B.Sc Hotel Management and BHMCT with commercial basic training kitchens and on-campus guest suites.",
+    "category": "Programmes",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_01",
+    "question": "Can I pay university fees in semester installments?",
+    "keywords": [
+      "fee",
+      "semester",
+      "installments",
+      "pay"
+    ],
+    "synonyms": [
+      "partial",
+      "split"
+    ],
+    "answer": "Yes, academic fees at LPU are paid semester-wise in two installments per academic year.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_02",
+    "question": "What payment modes are accepted for fee deposit?",
+    "keywords": [
+      "payment",
+      "modes",
+      "online",
+      "card",
+      "netbanking"
+    ],
+    "synonyms": [
+      "upi",
+      "draft",
+      "cheque",
+      "portal"
+    ],
+    "answer": "You can pay online via Net Banking, Credit/Debit Card, UPI on admission.lpu.in, or by Demand Draft drawn in favor of 'Lovely Professional University'.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_03",
+    "question": "Is there a security deposit during admission?",
+    "keywords": [
+      "security",
+      "deposit",
+      "caution",
+      "refundable"
+    ],
+    "synonyms": [
+      "security money"
+    ],
+    "answer": "Yes, a refundable security deposit of Rs 5,000 is collected during first-term registration, refundable upon programme completion.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_04",
+    "question": "What happens if fee payment is delayed?",
+    "keywords": [
+      "late",
+      "fine",
+      "delay",
+      "payment"
+    ],
+    "synonyms": [
+      "penalty",
+      "due date"
+    ],
+    "answer": "A nominal late fee (Rs 100 to Rs 500 per week) applies after the announced deadline, subject to examination clearance restrictions.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_05",
+    "question": "Are examination fees included in the tuition fee?",
+    "keywords": [
+      "exam",
+      "fee",
+      "included",
+      "examination"
+    ],
+    "synonyms": [
+      "extra charges"
+    ],
+    "answer": "End-term examination fee of approximately Rs 2,500 to Rs 3,000 per semester is billed separately before admit card issuance.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_06",
+    "question": "Is there any uniform or dress code fee?",
+    "keywords": [
+      "uniform",
+      "dress",
+      "code",
+      "fee"
+    ],
+    "synonyms": [
+      "blazer",
+      "clothes"
+    ],
+    "answer": "Professional courses (like Hotel Management, Law, and MBA) have prescribed blazer uniforms with vendor costs around Rs 3,000.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_07",
+    "question": "How can I obtain an official fee receipt for tax savings?",
+    "keywords": [
+      "fee",
+      "receipt",
+      "tax",
+      "80c"
+    ],
+    "synonyms": [
+      "income tax",
+      "ums"
+    ],
+    "answer": "Official fee receipts can be downloaded anytime from the student UMS portal under 'Fee Statements' for 80C tax deduction.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_08",
+    "question": "Does LPU offer any alumni sibling concession?",
+    "keywords": [
+      "sibling",
+      "concession",
+      "discount",
+      "brother",
+      "sister"
+    ],
+    "synonyms": [
+      "blood relation"
+    ],
+    "answer": "Yes, LPU offers a sibling concession of 10% on tuition fee for younger brothers/sisters studying concurrently at the university.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_09",
+    "question": "Is there any fee waiver for university staff wards?",
+    "keywords": [
+      "staff",
+      "ward",
+      "concession",
+      "faculty"
+    ],
+    "synonyms": [
+      "employee"
+    ],
+    "answer": "Yes, verified wards of regular LPU employees receive special institutional fee concessions per university HR policy.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_fee_10",
+    "question": "What is the fee for seat confirmation deposit?",
+    "keywords": [
+      "seat",
+      "booking",
+      "initial",
+      "deposit"
+    ],
+    "synonyms": [
+      "provisional",
+      "confirmation"
+    ],
+    "answer": "You can provisionally reserve your academic seat by depositing an initial registration fee of Rs 10,000 online.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_01",
+    "question": "What is LPUNEST exam?",
+    "keywords": [
+      "lpunest",
+      "what",
+      "entrance",
+      "exam"
+    ],
+    "synonyms": [
+      "test",
+      "about lpunest"
+    ],
+    "answer": "LPUNEST is Lovely Professional University National Entrance and Scholarship Test, serving both as admission qualifier and scholarship test.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_02",
+    "question": "Can I take LPUNEST from home?",
+    "keywords": [
+      "lpunest",
+      "home",
+      "remotely",
+      "proctored"
+    ],
+    "synonyms": [
+      "online exam",
+      "from home"
+    ],
+    "answer": "Yes, LPUNEST can be taken as a Remotely Proctored Online Exam from your laptop with webcam and internet connection.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_03",
+    "question": "Is LPUNEST compulsory for B.Tech admission?",
+    "keywords": [
+      "lpunest",
+      "compulsory",
+      "mandatory",
+      "btech"
+    ],
+    "synonyms": [
+      "necessary",
+      "required"
+    ],
+    "answer": "LPUNEST is required for B.Tech admission unless you hold an eligible rank/percentile in JEE Main or top board marks.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_04",
+    "question": "How can I book an LPUNEST exam slot?",
+    "keywords": [
+      "lpunest",
+      "slot",
+      "booking",
+      "schedule"
+    ],
+    "synonyms": [
+      "date",
+      "timing"
+    ],
+    "answer": "After submitting the application kit, log in to admission.lpu.in and choose your preferred date, shift timing, and exam mode.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_05",
+    "question": "What is the LPUNEST application kit cost?",
+    "keywords": [
+      "lpunest",
+      "kit",
+      "cost",
+      "application",
+      "fee"
+    ],
+    "synonyms": [
+      "price",
+      "charges"
+    ],
+    "answer": "The application fee is Rs 1,000 for Boys (soft copy kit Rs 500) and Rs 500 for Girls (soft copy kit Rs 250).",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_06",
+    "question": "What is the syllabus for LPUNEST B.Tech?",
+    "keywords": [
+      "lpunest",
+      "syllabus",
+      "pattern",
+      "btech"
+    ],
+    "synonyms": [
+      "topics",
+      "subjects"
+    ],
+    "answer": "The syllabus comprises Physics, Chemistry, Mathematics (or Biology), and General English based on CBSE 11th & 12th standards.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_07",
+    "question": "Is there negative marking in LPUNEST?",
+    "keywords": [
+      "negative",
+      "marking",
+      "lpunest",
+      "penalty"
+    ],
+    "synonyms": [
+      "minus marks"
+    ],
+    "answer": "No, there is no negative marking for incorrect answers in the LPUNEST examination.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_08",
+    "question": "What is the total duration and question count of LPUNEST?",
+    "keywords": [
+      "duration",
+      "questions",
+      "time",
+      "lpunest"
+    ],
+    "synonyms": [
+      "minutes",
+      "pattern"
+    ],
+    "answer": "The test is 150 minutes (2.5 hours) with 125 multiple-choice questions (MCQs).",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_09",
+    "question": "How many times can I attempt LPUNEST in one year?",
+    "keywords": [
+      "attempts",
+      "retake",
+      "lpunest",
+      "reappear"
+    ],
+    "synonyms": [
+      "second attempt",
+      "again"
+    ],
+    "answer": "Candidates can attempt LPUNEST up to 2 times in different schedules to improve their scholarship score.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_nest_10",
+    "question": "When are LPUNEST exam results announced?",
+    "keywords": [
+      "lpunest",
+      "result",
+      "dates",
+      "announcement"
+    ],
+    "synonyms": [
+      "scorecard",
+      "rank"
+    ],
+    "answer": "Results and scholarship scorecards are declared within 48 to 72 hours on your admission login portal.",
+    "category": "LPUNEST",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_01",
+    "question": "What is the highest scholarship offered at LPU?",
+    "keywords": [
+      "highest",
+      "scholarship",
+      "maximum",
+      "amount"
+    ],
+    "synonyms": [
+      "full waiver",
+      "100%"
+    ],
+    "answer": "LPU offers up to 50% tuition fee waiver on academic merit/LPUNEST, and up to 100% scholarship for national/international sports medalists.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_02",
+    "question": "Is 10+2 board marks considered for scholarship?",
+    "keywords": [
+      "board",
+      "marks",
+      "12th",
+      "scholarship"
+    ],
+    "synonyms": [
+      "percentage",
+      "cbse",
+      "icse"
+    ],
+    "answer": "Yes, candidates with 95%+ aggregate receive Phase-1 top scholarship, 90-94.9% receive Phase-2, and 80-89.9% receive Phase-3.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_03",
+    "question": "Does JEE Main score qualify for LPU scholarship?",
+    "keywords": [
+      "jee",
+      "main",
+      "percentile",
+      "scholarship"
+    ],
+    "synonyms": [
+      "nta score",
+      "rank"
+    ],
+    "answer": "Yes, candidates with high JEE Main NTA percentiles qualify directly for top-tier scholarships without needing separate LPUNEST.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_04",
+    "question": "What are the scholarship renewal conditions each year?",
+    "keywords": [
+      "renewal",
+      "conditions",
+      "maintain",
+      "cgpa"
+    ],
+    "synonyms": [
+      "continue",
+      "subsequent years"
+    ],
+    "answer": "To retain scholarship across subsequent years, a student must maintain a minimum CGPA of 6.5 to 7.0 and have no disciplinary or backlog issues.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_05",
+    "question": "Is scholarship available for defense and police personnel wards?",
+    "keywords": [
+      "defense",
+      "army",
+      "police",
+      "capf",
+      "scholarship"
+    ],
+    "synonyms": [
+      "military",
+      "paramilitary"
+    ],
+    "answer": "Yes, verified wards of serving and retired Defense and CAPF personnel receive a special 20% tuition fee concession.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_06",
+    "question": "Is there a scholarship for single girl children?",
+    "keywords": [
+      "single",
+      "girl",
+      "child",
+      "scholarship"
+    ],
+    "synonyms": [
+      "beti",
+      "female"
+    ],
+    "answer": "Yes, LPU offers a dedicated Single Girl Child scholarship providing up to 20% fee waiver across semesters.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_07",
+    "question": "Can sports athletes get free hostel along with scholarship?",
+    "keywords": [
+      "sports",
+      "free",
+      "hostel",
+      "athlete"
+    ],
+    "synonyms": [
+      "national",
+      "international"
+    ],
+    "answer": "Yes, top medal winners representing state/country in recognized championships can receive 100% tuition waiver + complimentary hostel room.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_08",
+    "question": "Does LPU offer education loan assistance?",
+    "keywords": [
+      "education",
+      "loan",
+      "bank",
+      "assistance"
+    ],
+    "synonyms": [
+      "sbi",
+      "pnb"
+    ],
+    "answer": "Yes, LPU has tie-ups with SBI, PNB, Canara Bank, and Union Bank for hassle-free education loan sanction with on-campus loan facilitation desk.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_09",
+    "question": "Is scholarship available for students with disability (Divyang)?",
+    "keywords": [
+      "disability",
+      "divyang",
+      "pwd",
+      "handicapped"
+    ],
+    "synonyms": [
+      "special needs"
+    ],
+    "answer": "Yes, students with benchmark disability (40% or more) receive a special financial aid concession of 20% to 25%.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_sch_10",
+    "question": "Can scholarship be upgraded in Phase 2 if I score higher?",
+    "keywords": [
+      "upgrade",
+      "phase",
+      "better",
+      "score"
+    ],
+    "synonyms": [
+      "increase scholarship"
+    ],
+    "answer": "Yes, if your score in a subsequent LPUNEST phase qualifies for a higher slab, the higher scholarship bracket is automatically applied.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_01",
+    "question": "What room types are available in LPU hostels?",
+    "keywords": [
+      "hostel",
+      "room",
+      "types",
+      "options"
+    ],
+    "synonyms": [
+      "single",
+      "double",
+      "triple",
+      "four seater",
+      "ac"
+    ],
+    "answer": "LPU offers Standard 4-Seater, 3-Seater, 2-Seater, Single Seater, and Apartment Style rooms in both AC and Non-AC configurations.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_02",
+    "question": "What is the fee for a 4-seater Non-AC hostel room?",
+    "keywords": [
+      "4-seater",
+      "non-ac",
+      "hostel",
+      "fee"
+    ],
+    "synonyms": [
+      "four seater",
+      "cheapest"
+    ],
+    "answer": "Standard 4-Seater Non-AC hostel room fee is approximately Rs 80,000 per academic year.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_03",
+    "question": "What is the fee for an Air-Conditioned (AC) hostel room?",
+    "keywords": [
+      "ac",
+      "hostel",
+      "room",
+      "charges"
+    ],
+    "synonyms": [
+      "air conditioned",
+      "cost"
+    ],
+    "answer": "AC rooms range from Rs 1,20,000 / year (3-Seater AC) to Rs 1,90,000 / year (Single Seater AC apartment).",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_04",
+    "question": "What is the standard mess meal plan fee?",
+    "keywords": [
+      "mess",
+      "food",
+      "fee",
+      "plan"
+    ],
+    "synonyms": [
+      "canteen",
+      "meals"
+    ],
+    "answer": "The standard mess plan is Rs 40,000 per year, covering 4 balanced vegetarian meals daily (breakfast, lunch, evening snacks, dinner).",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_05",
+    "question": "Are non-vegetarian meals served in LPU mess?",
+    "keywords": [
+      "non-veg",
+      "chicken",
+      "meat",
+      "mess"
+    ],
+    "synonyms": [
+      "eggs",
+      "food court"
+    ],
+    "answer": "Hostel mess counters serve 100% vegetarian meals. Non-vegetarian meals and egg items are available at licensed food courts in UniMall.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_06",
+    "question": "What is the hostel gate curfew timing?",
+    "keywords": [
+      "curfew",
+      "timing",
+      "in-time",
+      "hostel"
+    ],
+    "synonyms": [
+      "gate closing",
+      "night"
+    ],
+    "answer": "Hostel return curfew is strictly 7:30 PM (7:00 PM during winters). Turnstile biometric entry alerts are transmitted to parents.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_07",
+    "question": "Is Wi-Fi available inside hostel rooms?",
+    "keywords": [
+      "wifi",
+      "internet",
+      "hostel",
+      "speed"
+    ],
+    "synonyms": [
+      "broadband",
+      "lan"
+    ],
+    "answer": "Yes, every residential block has high-speed 24x7 Wi-Fi coverage managed through university student credentials.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_08",
+    "question": "What laundry facilities are provided to hostellers?",
+    "keywords": [
+      "laundry",
+      "washing",
+      "clothes",
+      "hostel"
+    ],
+    "synonyms": [
+      "washing machine"
+    ],
+    "answer": "Hostels have commercial mechanized laundry counters (washing & iron press) available via prepaid coupon packages.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_09",
+    "question": "Is a local guardian mandatory for girls hostel admission?",
+    "keywords": [
+      "guardian",
+      "girls",
+      "hostel",
+      "local"
+    ],
+    "synonyms": [
+      "local guardian",
+      "parent"
+    ],
+    "answer": "A designated local guardian form with verified contact information and ID proof is required during girls hostel check-in.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_host_10",
+    "question": "What medical support is available for hostellers?",
+    "keywords": [
+      "medical",
+      "doctor",
+      "hospital",
+      "emergency"
+    ],
+    "synonyms": [
+      "dispensary",
+      "ambulance"
+    ],
+    "answer": "UniHospital is a 24x7 in-campus multi-specialty hospital with resident doctors, ambulances, and emergency medical trauma care.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_01",
+    "question": "What documents are required during admission?",
+    "keywords": [
+      "documents",
+      "required",
+      "list",
+      "admission"
+    ],
+    "synonyms": [
+      "papers",
+      "certificates",
+      "marksheets"
+    ],
+    "answer": "Key documents: 10th & 12th marksheets, LPUNEST/entrance scorecard, Transfer/Migration Certificate, Character Certificate, Aadhaar card, and photos.",
+    "category": "Documents",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_02",
+    "question": "Is Migration Certificate required in original?",
+    "keywords": [
+      "migration",
+      "certificate",
+      "original",
+      "required"
+    ],
+    "synonyms": [
+      "board transfer"
+    ],
+    "answer": "Yes, original Migration Certificate from your previous Board/University must be submitted before term registration closes.",
+    "category": "Documents",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_03",
+    "question": "When is the Phase 1 admission deadline?",
+    "keywords": [
+      "deadline",
+      "phase 1",
+      "last date",
+      "admission"
+    ],
+    "synonyms": [
+      "closing date",
+      "apply"
+    ],
+    "answer": "Phase 1 admission and maximum scholarship application deadline is 31 May 2026.",
+    "category": "Deadlines",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_04",
+    "question": "When do academic classes start for freshers?",
+    "keywords": [
+      "classes",
+      "start",
+      "freshers",
+      "induction"
+    ],
+    "synonyms": [
+      "academic year",
+      "commencement"
+    ],
+    "answer": "Orientation and Freshmen Induction commence in early August 2026, followed by academic lectures.",
+    "category": "Deadlines",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_05",
+    "question": "Can I apply for admission before 12th board results are declared?",
+    "keywords": [
+      "result",
+      "awaited",
+      "12th",
+      "provisional"
+    ],
+    "synonyms": [
+      "before results"
+    ],
+    "answer": "Yes, you can register provisionally on 'Result Awaited' basis using your 10th marks and 12th admit card.",
+    "category": "Admission",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_06",
+    "question": "What is the website for online admission?",
+    "keywords": [
+      "portal",
+      "website",
+      "apply",
+      "online"
+    ],
+    "synonyms": [
+      "link",
+      "url"
+    ],
+    "answer": "Online admission and slot booking portal is https://admission.lpu.in.",
+    "category": "Admission",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_07",
+    "question": "What is the fee for admission registration kit?",
+    "keywords": [
+      "registration",
+      "kit",
+      "cost",
+      "fee"
+    ],
+    "synonyms": [
+      "brochure",
+      "application"
+    ],
+    "answer": "The standard university admission prospectus and registration kit fee is Rs 1,000 (Rs 500 for soft copy).",
+    "category": "Admission",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_08",
+    "question": "Can I change my course after provisional admission?",
+    "keywords": [
+      "change",
+      "course",
+      "branch",
+      "switch"
+    ],
+    "synonyms": [
+      "transfer branch"
+    ],
+    "answer": "Yes, course change is permitted before the formal session start, subject to meeting eligibility and seat availability.",
+    "category": "Admission",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_09",
+    "question": "Is an anti-ragging affidavit required?",
+    "keywords": [
+      "anti-ragging",
+      "affidavit",
+      "undertaking",
+      "mandatory"
+    ],
+    "synonyms": [
+      "ragging form"
+    ],
+    "answer": "Yes, mandatory UGC anti-ragging affidavits signed by the student and parent must be submitted online.",
+    "category": "Documents",
+    "_sample": false
+  },
+  {
+    "id": "faq_doc_10",
+    "question": "Do I need to carry original marksheets during reporting?",
+    "keywords": [
+      "original",
+      "marksheets",
+      "physical",
+      "verification"
+    ],
+    "synonyms": [
+      "reporting"
+    ],
+    "answer": "Yes, original marksheets and certificates must be presented for physical spot verification during Freshmen Induction.",
+    "category": "Documents",
+    "_sample": false
+  },
+  {
+    "id": "faq_plc_01",
+    "question": "What was the highest placement package at LPU?",
+    "keywords": [
+      "highest",
+      "package",
+      "placement",
+      "salary"
+    ],
+    "synonyms": [
+      "crore",
+      "maximum package"
+    ],
+    "answer": "The highest international package is Rs 3 Crore per annum, and the highest domestic package is Rs 64 LPA.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_plc_02",
+    "question": "What is the average package for B.Tech CSE?",
+    "keywords": [
+      "average",
+      "package",
+      "cse",
+      "salary"
+    ],
+    "synonyms": [
+      "mean package"
+    ],
+    "answer": "The average package for B.Tech CSE graduates is between Rs 7.5 LPA to Rs 10 LPA with top quartile exceeding Rs 15 LPA.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_plc_03",
+    "question": "Which top companies visit LPU for campus recruitment?",
+    "keywords": [
+      "companies",
+      "recruiters",
+      "visit",
+      "campus"
+    ],
+    "synonyms": [
+      "google",
+      "microsoft",
+      "amazon"
+    ],
+    "answer": "Recruiters include Google, Microsoft, Amazon, Capgemini, Cognizant, Infosys, Palo Alto Networks, Bosch, and Texas Instruments.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_plc_04",
+    "question": "When do campus internship drives start?",
+    "keywords": [
+      "internship",
+      "semester",
+      "stipend",
+      "start"
+    ],
+    "synonyms": [
+      "summer training"
+    ],
+    "answer": "Internship drives commence from the 5th semester (3rd year), with monthly stipends reaching up to Rs 1.5 Lakh.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_plc_05",
+    "question": "Does LPU have a dedicated placement preparation cell?",
+    "keywords": [
+      "placement",
+      "cell",
+      "training",
+      "preparation"
+    ],
+    "synonyms": [
+      "soft skills",
+      "aptitude"
+    ],
+    "answer": "Yes, the Center for Professional Enhancement (CPE) conducts mandatory aptitude, coding, and interview prep modules.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_01",
+    "question": "What is UniMall at LPU?",
+    "keywords": [
+      "unimall",
+      "shopping",
+      "mall",
+      "campus"
+    ],
+    "synonyms": [
+      "stores",
+      "food court"
+    ],
+    "answer": "UniMall is an in-campus 5-story shopping center with retail apparel stores, cafeterias, salons, banks, and recreation zones.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_02",
+    "question": "What sports facilities are available at LPU?",
+    "keywords": [
+      "sports",
+      "indoor",
+      "stadium",
+      "gym"
+    ],
+    "synonyms": [
+      "swimming pool",
+      "badminton"
+    ],
+    "answer": "LPU features Olympic-standard sports arena, heated swimming pool, badminton/squash courts, shooting range, and football stadium.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_03",
+    "question": "Is LPU campus safe for female students?",
+    "keywords": [
+      "safety",
+      "security",
+      "female",
+      "girls",
+      "safe"
+    ],
+    "synonyms": [
+      "guards",
+      "cctv"
+    ],
+    "answer": "Campus has 4000+ CCTV cameras, female security guards, biometric access, and 24x7 automated security patrols.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_04",
+    "question": "What is LPU bus transport fee?",
+    "keywords": [
+      "bus",
+      "transport",
+      "fee",
+      "routes"
+    ],
+    "synonyms": [
+      "daily commute"
+    ],
+    "answer": "University day-scholar bus transport costs Rs 34,000 to Rs 48,000 / year covering Jalandhar, Phagwara, Ludhiana, and Amritsar.",
+    "category": "Transport",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_05",
+    "question": "What is the minimum attendance requirement?",
+    "keywords": [
+      "attendance",
+      "minimum",
+      "75%",
+      "rules"
+    ],
+    "synonyms": [
+      "medical",
+      "shortage"
+    ],
+    "answer": "LPU mandates minimum 75% aggregate attendance per subject. Below 75% leads to course debarment from end-term exams.",
+    "category": "Attendance",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_06",
+    "question": "What is the fee refund policy if I withdraw admission?",
+    "keywords": [
+      "refund",
+      "policy",
+      "withdraw",
+      "cancellation"
+    ],
+    "synonyms": [
+      "money back"
+    ],
+    "answer": "LPU adheres to UGC refund guidelines: 100% refund (less max Rs 1,000 fee) if withdrawn 15+ days before academic commencement.",
+    "category": "Refund Policy",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_07",
+    "question": "Can Diploma holders join B.Tech directly in 2nd year?",
+    "keywords": [
+      "lateral",
+      "entry",
+      "diploma",
+      "2nd year"
+    ],
+    "synonyms": [
+      "polytechnic",
+      "direct admission"
+    ],
+    "answer": "Yes, Lateral Entry allows 3-year Polytechnic diploma holders with 60% marks to enroll directly into B.Tech 3rd semester.",
+    "category": "Lateral Entry",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_08",
+    "question": "What support is available for international/NRI students?",
+    "keywords": [
+      "international",
+      "nri",
+      "foreign",
+      "visa"
+    ],
+    "synonyms": [
+      "frro",
+      "overseas"
+    ],
+    "answer": "Dedicated Division of International Affairs assists with student visa, FRRO police registration, and international residential floors.",
+    "category": "International Students",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_09",
+    "question": "What is LPU anti-ragging policy?",
+    "keywords": [
+      "ragging",
+      "anti-ragging",
+      "discipline",
+      "punishment"
+    ],
+    "synonyms": [
+      "zero tolerance"
+    ],
+    "answer": "LPU enforces a strict Zero-Tolerance Anti-Ragging policy; any ragging offense results in police FIR and immediate expulsion.",
+    "category": "Campus Rules",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_10",
+    "question": "What are the admission helpline phone numbers?",
+    "keywords": [
+      "helpline",
+      "phone",
+      "number",
+      "contact"
+    ],
+    "synonyms": [
+      "call",
+      "toll free"
+    ],
+    "answer": "Admissions Helpline: +91-1822-300360, +91-1822-285555 or Toll-Free 1800 102 4430.",
+    "category": "Contact",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_11",
+    "question": "What is the official admissions email address?",
+    "keywords": [
+      "email",
+      "mail",
+      "contact",
+      "address"
+    ],
+    "synonyms": [
+      "helpdesk"
+    ],
+    "answer": "Official Admissions Email: admissions@lpu.in (general inquiries: info@lpu.in).",
+    "category": "Contact",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_12",
+    "question": "Where is LPU located and how to reach by train?",
+    "keywords": [
+      "location",
+      "address",
+      "reach",
+      "station"
+    ],
+    "synonyms": [
+      "phagwara",
+      "jalandhar",
+      "railway"
+    ],
+    "answer": "LPU is on Jalandhar-Delhi G.T. Road, Phagwara, Punjab. Nearest railway stations: Phagwara Jn (8 km) and Jalandhar Cantt (12 km).",
+    "category": "Contact",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_13",
+    "question": "Are there ATMs and banks inside LPU campus?",
+    "keywords": [
+      "bank",
+      "atm",
+      "cash",
+      "campus"
+    ],
+    "synonyms": [
+      "sbi",
+      "pnb branch"
+    ],
+    "answer": "Yes, full-fledged branches and 15+ ATMs of SBI, PNB, and Oriental Bank are located inside campus.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_14",
+    "question": "Does LPU have student clubs and cultural societies?",
+    "keywords": [
+      "clubs",
+      "societies",
+      "cultural",
+      "student life"
+    ],
+    "synonyms": [
+      "dance",
+      "music",
+      "drama"
+    ],
+    "answer": "LPU hosts 150+ student-led clubs in music, robotics, dramatics, fashion, coding, photography, and social welfare.",
+    "category": "Campus Life",
+    "_sample": false
+  },
+  {
+    "id": "faq_cam_15",
+    "question": "Are student internships allowed outside Punjab?",
+    "keywords": [
+      "internship",
+      "outside",
+      "bangalore",
+      "delhi"
+    ],
+    "synonyms": [
+      "on-site"
+    ],
+    "answer": "Yes, students are actively placed in internships across Bengaluru, Hyderabad, Gurugram, Pune, Mumbai, and abroad.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_01",
+    "question": "What is B.Design Fashion fee and eligibility?",
+    "keywords": [
+      "b.design",
+      "fashion",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Design Fashion at LPU is a 4 Years programme with an annual fee of Rs 1,90,000. Eligibility: 50% in 10+2 with Design Aptitude LPUNEST.",
+    "category": "Fashion",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_02",
+    "question": "What is B.Sc Nursing fee and eligibility?",
+    "keywords": [
+      "b.sc",
+      "nursing",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Sc Nursing at LPU is a 4 Years programme with an annual fee of Rs 1,40,000. Eligibility: 45% in 10+2 with PCB and English.",
+    "category": "Nursing",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_03",
+    "question": "What is B.Com (Hons) fee and eligibility?",
+    "keywords": [
+      "b.com",
+      "(hons)",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Com (Hons) at LPU is a 3 Years programme with an annual fee of Rs 1,50,000. Eligibility: 50% in 10+2 with Commerce/Maths.",
+    "category": "Commerce",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_04",
+    "question": "What is BA Journalism fee and eligibility?",
+    "keywords": [
+      "ba",
+      "journalism",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "BA Journalism at LPU is a 3 Years programme with an annual fee of Rs 1,30,000. Eligibility: 50% in 10+2 with English.",
+    "category": "Media",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_05",
+    "question": "What is B.Sc Animation fee and eligibility?",
+    "keywords": [
+      "b.sc",
+      "animation",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Sc Animation at LPU is a 3 Years programme with an annual fee of Rs 1,60,000. Eligibility: 50% in 10+2 with creativity test.",
+    "category": "Animation",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_06",
+    "question": "What is B.Tech AI & Data Science fee and eligibility?",
+    "keywords": [
+      "b.tech",
+      "ai",
+      "&",
+      "data",
+      "science",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Tech AI & Data Science at LPU is a 4 Years programme with an annual fee of Rs 2,50,000. Eligibility: 60% in 10+2 PCM + LPUNEST.",
+    "category": "AI",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_07",
+    "question": "What is B.Tech Cyber Security fee and eligibility?",
+    "keywords": [
+      "b.tech",
+      "cyber",
+      "security",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Tech Cyber Security at LPU is a 4 Years programme with an annual fee of Rs 2,40,000. Eligibility: 60% in 10+2 PCM + LPUNEST.",
+    "category": "Cyber Security",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_08",
+    "question": "What is B.Tech Robotics & Automation fee and eligibility?",
+    "keywords": [
+      "b.tech",
+      "robotics",
+      "&",
+      "automation",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Tech Robotics & Automation at LPU is a 4 Years programme with an annual fee of Rs 2,10,000. Eligibility: 55% in 10+2 PCM + LPUNEST.",
+    "category": "Robotics",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_09",
+    "question": "What is M.Sc Data Science fee and eligibility?",
+    "keywords": [
+      "m.sc",
+      "data",
+      "science",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "M.Sc Data Science at LPU is a 2 Years programme with an annual fee of Rs 1,80,000. Eligibility: 50% in B.Sc/BCA with Math/Stats.",
+    "category": "Data Science",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_10",
+    "question": "What is M.Sc Biotechnology fee and eligibility?",
+    "keywords": [
+      "m.sc",
+      "biotechnology",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "M.Sc Biotechnology at LPU is a 2 Years programme with an annual fee of Rs 1,70,000. Eligibility: 50% in B.Sc Life Sciences.",
+    "category": "Biotechnology",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_11",
+    "question": "What is B.Ed fee and eligibility?",
+    "keywords": [
+      "b.ed",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.Ed at LPU is a 2 Years programme with an annual fee of Rs 80,000. Eligibility: 50% in Graduation/Post Graduation.",
+    "category": "Education",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_12",
+    "question": "What is B.P.Ed (Physical Education) fee and eligibility?",
+    "keywords": [
+      "b.p.ed",
+      "(physical",
+      "education)",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "B.P.Ed (Physical Education) at LPU is a 2 Years programme with an annual fee of Rs 70,000. Eligibility: 50% in Bachelor with sports test.",
+    "category": "Sports Education",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_13",
+    "question": "What is LLM (Master of Laws) fee and eligibility?",
+    "keywords": [
+      "llm",
+      "(master",
+      "of",
+      "laws)",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "LLM (Master of Laws) at LPU is a 1 Year programme with an annual fee of Rs 1,20,000. Eligibility: 55% in LLB degree.",
+    "category": "Law PG",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_14",
+    "question": "What is Executive MBA fee and eligibility?",
+    "keywords": [
+      "executive",
+      "mba",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "Executive MBA at LPU is a 2 Years programme with an annual fee of Rs 2,90,000. Eligibility: Graduation with 2+ years work experience.",
+    "category": "Management",
+    "_sample": false
+  },
+  {
+    "id": "faq_course_15",
+    "question": "What is Ph.D Research fee and eligibility?",
+    "keywords": [
+      "ph.d",
+      "research",
+      "fee",
+      "eligibility"
+    ],
+    "synonyms": [
+      "duration",
+      "requirements",
+      "course"
+    ],
+    "answer": "Ph.D Research at LPU is a 3 to 5 Years programme with an annual fee of Rs 1,00,000 / year. Eligibility: Master's degree with 55% + LPUNEST / UGC NET.",
+    "category": "Doctoral",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_01",
+    "question": "Tell me about Central Library at LPU",
+    "keywords": [
+      "library",
+      "books",
+      "reading",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Central Library at LPU holds 1.5 million physical books with 24x7 reading halls during exams.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_02",
+    "question": "Tell me about Gym and Fitness Center at LPU",
+    "keywords": [
+      "gym",
+      "fitness",
+      "workout",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Gym and Fitness Center at LPU has separate cardio, weight training, and crossfit floors with certified instructors.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_03",
+    "question": "Tell me about Swimming Pool at LPU",
+    "keywords": [
+      "swimming",
+      "pool",
+      "water",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Swimming Pool at LPU is an all-weather heated Olympic-size indoor swimming complex.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_04",
+    "question": "Tell me about Post Office at LPU",
+    "keywords": [
+      "post",
+      "office",
+      "courier",
+      "speed post",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Post Office at LPU offers full India Post postal, speed post, and parcel services inside campus.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_05",
+    "question": "Tell me about Food Kiosks at LPU",
+    "keywords": [
+      "food",
+      "dominos",
+      "subway",
+      "kiosk",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Food Kiosks at LPU include Domino's, Subway, CCD, and Chaayos outlets inside campus.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_06",
+    "question": "Tell me about Electric Shuttles at LPU",
+    "keywords": [
+      "shuttle",
+      "rickshaw",
+      "transport",
+      "electric",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Electric Shuttles at LPU provide eco-friendly green transport e-rickshaws across campus blocks.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_07",
+    "question": "Tell me about Campus Ambulance at LPU",
+    "keywords": [
+      "ambulance",
+      "emergency",
+      "medical",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Campus Ambulance at LPU provides 24-hour emergency response connected to UniHospital.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_08",
+    "question": "Tell me about Pharmacy Counter at LPU",
+    "keywords": [
+      "pharmacy",
+      "medicine",
+      "chemist",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Pharmacy Counter at LPU stocks prescription medications and healthcare essentials round the clock.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_09",
+    "question": "Tell me about Counseling & Mental Health at LPU",
+    "keywords": [
+      "counseling",
+      "mental",
+      "health",
+      "stress",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Counseling & Mental Health at LPU offers confidential psychological and career counseling services.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_10",
+    "question": "Tell me about Auditoriums at LPU",
+    "keywords": [
+      "auditorium",
+      "hall",
+      "events",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Auditoriums at LPU include the Shanti Devi Mittal Auditorium seating 3,000+ delegates.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_11",
+    "question": "Tell me about Open Air Theater at LPU",
+    "keywords": [
+      "theater",
+      "concert",
+      "drama",
+      "oat",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Open Air Theater at LPU hosts regular university concerts, DJ nights, and theatrical plays.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_12",
+    "question": "Tell me about Language Labs at LPU",
+    "keywords": [
+      "language",
+      "lab",
+      "french",
+      "german",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Language Labs at LPU help students master foreign languages like French, German, Spanish, and Japanese.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_13",
+    "question": "Tell me about Robotics Lab at LPU",
+    "keywords": [
+      "robotics",
+      "automation",
+      "lab",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Robotics Lab at LPU is equipped with industrial robot arms and mechatronics testing kits.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_14",
+    "question": "Tell me about Incubation Center at LPU",
+    "keywords": [
+      "startup",
+      "incubator",
+      "entrepreneurship",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Incubation Center at LPU provides seed funding and office space for student startups.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_15",
+    "question": "Tell me about Patent Cell at LPU",
+    "keywords": [
+      "patent",
+      "filing",
+      "intellectual property",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Patent Cell at LPU funds and guides patent filings by undergraduate and postgraduate students.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_16",
+    "question": "Tell me about Student Council at LPU",
+    "keywords": [
+      "council",
+      "student union",
+      "representation",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Student Council at LPU serves as the democratic liaison between student body and university authorities.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_17",
+    "question": "Tell me about Luggage Storage at LPU",
+    "keywords": [
+      "locker",
+      "luggage",
+      "storage",
+      "cloakroom",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Luggage Storage at LPU provides locker facilities during summer semester breaks.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_18",
+    "question": "Tell me about Guest House at LPU",
+    "keywords": [
+      "guest",
+      "house",
+      "parents",
+      "stay",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Guest House at LPU provides star-rated campus accommodation for visiting parents.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_19",
+    "question": "Tell me about Printing & Xerox at LPU",
+    "keywords": [
+      "printing",
+      "xerox",
+      "photocopy",
+      "stationery",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Printing & Xerox at LPU shops in academic blocks offer document printing, binding, and stationery.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_20",
+    "question": "Tell me about Uniform Stitching at LPU",
+    "keywords": [
+      "tailor",
+      "uniform",
+      "stitching",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Uniform Stitching at LPU tailoring centers on campus measure and deliver student uniforms.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_21",
+    "question": "Tell me about Bank Loan Desk at LPU",
+    "keywords": [
+      "loan",
+      "desk",
+      "bank",
+      "interest",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Bank Loan Desk at LPU assists parents with instant education loan interest certificate processing.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_22",
+    "question": "Tell me about Fee Counters at LPU",
+    "keywords": [
+      "fee",
+      "counter",
+      "payment",
+      "accounts",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Fee Counters at LPU accept card payments and clear account balances inside block 29.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_23",
+    "question": "Tell me about Parent Portal at LPU",
+    "keywords": [
+      "parent",
+      "portal",
+      "attendance",
+      "marks",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Parent Portal at LPU gives parents mobile app access to view real-time student attendance and marks.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_24",
+    "question": "Tell me about UMS App at LPU",
+    "keywords": [
+      "ums",
+      "app",
+      "mobile",
+      "erp",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "UMS App at LPU is LPU's official mobile ERP app for timetables, assignments, and grades.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_amenity_25",
+    "question": "Tell me about Alumni Association at LPU",
+    "keywords": [
+      "alumni",
+      "network",
+      "graduates",
+      "facility",
+      "campus"
+    ],
+    "synonyms": [
+      "details",
+      "service"
+    ],
+    "answer": "Alumni Association at LPU connects 50,000+ LPU alumni globally across 70 countries.",
+    "category": "Campus Facilities",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_126",
+    "question": "NATA score required for B.Arch?",
+    "keywords": [
+      "nata",
+      "score",
+      "barch",
+      "cutoff"
+    ],
+    "synonyms": [
+      "architecture"
+    ],
+    "answer": "A valid NATA score with minimum 50% aggregate in 10+2 with PCM is mandatory for B.Arch.",
+    "category": "Architecture",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_127",
+    "question": "Is CUET score accepted for admission?",
+    "keywords": [
+      "cuet",
+      "ug",
+      "pg",
+      "score"
+    ],
+    "synonyms": [
+      "common entrance"
+    ],
+    "answer": "Yes, CUET scores are accepted for B.Tech, BCA, BBA, B.Sc, and other undergraduate programs.",
+    "category": "Entrance Exams",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_128",
+    "question": "Can I get direct admission based on 12th marks?",
+    "keywords": [
+      "direct",
+      "admission",
+      "12th",
+      "marks"
+    ],
+    "synonyms": [
+      "without exam"
+    ],
+    "answer": "Direct admission is granted in non-engineering courses if you meet the minimum eligibility cutoff.",
+    "category": "Admission",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_129",
+    "question": "Are hostel rooms air conditioned?",
+    "keywords": [
+      "hostel",
+      "air",
+      "conditioned",
+      "ac"
+    ],
+    "synonyms": [
+      "cooling"
+    ],
+    "answer": "Both AC and non-AC rooms are available across boys and girls residential blocks.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_130",
+    "question": "What are mess food timings?",
+    "keywords": [
+      "mess",
+      "timings",
+      "breakfast",
+      "dinner"
+    ],
+    "synonyms": [
+      "food schedule"
+    ],
+    "answer": "Breakfast: 7:30-9:30 AM, Lunch: 12:00-2:00 PM, Snacks: 5:00-6:00 PM, Dinner: 7:30-9:30 PM.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_131",
+    "question": "Is iron allowed in hostel room?",
+    "keywords": [
+      "iron",
+      "kettle",
+      "appliances",
+      "hostel"
+    ],
+    "synonyms": [
+      "electrical"
+    ],
+    "answer": "Heavy heating appliances like electric irons and heaters are restricted for fire safety; laundromat services are provided.",
+    "category": "Hostel Rules",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_132",
+    "question": "Can parents visit hostel rooms?",
+    "keywords": [
+      "parents",
+      "visit",
+      "hostel",
+      "rooms"
+    ],
+    "synonyms": [
+      "relatives"
+    ],
+    "answer": "Parents can meet students at designated reception lounges and stay at the on-campus university guest house.",
+    "category": "Hostel Rules",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_133",
+    "question": "What is night out pass policy?",
+    "keywords": [
+      "night",
+      "out",
+      "pass",
+      "leave"
+    ],
+    "synonyms": [
+      "home visit"
+    ],
+    "answer": "Hostel leave/night-out requires prior online approval from parents via the UMS Parent Portal.",
+    "category": "Hostel Rules",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_134",
+    "question": "Are day scholars allowed to enter hostels?",
+    "keywords": [
+      "day",
+      "scholar",
+      "enter",
+      "hostels"
+    ],
+    "synonyms": [
+      "outsider"
+    ],
+    "answer": "No, day scholars and outside visitors are not permitted inside residential hostel buildings.",
+    "category": "Hostel Rules",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_135",
+    "question": "How is the Wi-Fi speed on campus?",
+    "keywords": [
+      "wifi",
+      "speed",
+      "internet",
+      "mbps"
+    ],
+    "synonyms": [
+      "broadband"
+    ],
+    "answer": "LPU has a 10 Gbps optical fiber backbone providing high-speed internet throughout campus.",
+    "category": "Infrastructure",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_136",
+    "question": "Does LPU provide laptops to students?",
+    "keywords": [
+      "laptop",
+      "free",
+      "provided",
+      "students"
+    ],
+    "synonyms": [
+      "computer"
+    ],
+    "answer": "Students bring their own laptops; software licenses for MATLAB, Oracle, Adobe, and Windows are provided free.",
+    "category": "Academic",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_137",
+    "question": "Can I pay fees with credit card?",
+    "keywords": [
+      "credit",
+      "card",
+      "fee",
+      "payment"
+    ],
+    "synonyms": [
+      "visa",
+      "mastercard"
+    ],
+    "answer": "Yes, all major credit cards, debit cards, and UPI apps are accepted on admission.lpu.in.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_138",
+    "question": "Is there an installment option for hostel fee?",
+    "keywords": [
+      "hostel",
+      "fee",
+      "installment",
+      "split"
+    ],
+    "synonyms": [
+      "payment parts"
+    ],
+    "answer": "Hostel fees are payable on an annual booking basis to secure room allotment.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_139",
+    "question": "What is refund process if visa is rejected?",
+    "keywords": [
+      "visa",
+      "rejected",
+      "refund",
+      "international"
+    ],
+    "synonyms": [
+      "embassy"
+    ],
+    "answer": "International students receive 100% refund of deposited tuition fees upon submitting proof of visa rejection.",
+    "category": "Refund",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_140",
+    "question": "Are scholarships available for second year?",
+    "keywords": [
+      "scholarship",
+      "second",
+      "year",
+      "renewal"
+    ],
+    "synonyms": [
+      "subsequent"
+    ],
+    "answer": "Yes, academic scholarships continue in 2nd, 3rd, and 4th years if you maintain the requisite CGPA without backlogs.",
+    "category": "Scholarships",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_141",
+    "question": "What is LPU Phagwara pin code?",
+    "keywords": [
+      "pin",
+      "code",
+      "postal",
+      "zip"
+    ],
+    "synonyms": [
+      "address"
+    ],
+    "answer": "LPU postal pin code is 144411 (Phagwara, Punjab).",
+    "category": "Contact",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_142",
+    "question": "Which airport is closest to LPU?",
+    "keywords": [
+      "airport",
+      "closest",
+      "flight",
+      "reach"
+    ],
+    "synonyms": [
+      "aerodrome"
+    ],
+    "answer": "Sri Guru Ram Dass Jee International Airport, Amritsar (ATQ) and Shaheed Bhagat Singh Airport, Chandigarh (IXC).",
+    "category": "Transport",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_143",
+    "question": "Are local taxis and autos available?",
+    "keywords": [
+      "taxi",
+      "auto",
+      "cab",
+      "uber"
+    ],
+    "synonyms": [
+      "ola"
+    ],
+    "answer": "Yes, Uber, Ola, local autos, and pre-paid campus cabs operate round the clock at the Main Gate.",
+    "category": "Transport",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_144",
+    "question": "What is the campus hospital contact?",
+    "keywords": [
+      "hospital",
+      "phone",
+      "emergency",
+      "doctor"
+    ],
+    "synonyms": [
+      "unihospital"
+    ],
+    "answer": "UniHospital 24x7 Emergency Desk: +91-1822-300300.",
+    "category": "Contact",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_145",
+    "question": "Are there coding hackathons at LPU?",
+    "keywords": [
+      "hackathon",
+      "coding",
+      "competitions",
+      "tech"
+    ],
+    "synonyms": [
+      "programming"
+    ],
+    "answer": "Yes, LPU hosts national hackathons, Smart India Hackathon nodes, and ACM-ICPC chapter contests.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_146",
+    "question": "Does Google hire from LPU?",
+    "keywords": [
+      "google",
+      "hire",
+      "recruitment",
+      "faang"
+    ],
+    "synonyms": [
+      "top company"
+    ],
+    "answer": "Yes, Google has hired multiple software engineers from LPU with packages exceeding Rs 60 LPA.",
+    "category": "Placements",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_147",
+    "question": "Can I get a single AC room in first year?",
+    "keywords": [
+      "single",
+      "ac",
+      "first",
+      "year"
+    ],
+    "synonyms": [
+      "room allotment"
+    ],
+    "answer": "Yes, single-seater AC rooms are available on a first-come, first-served online booking basis.",
+    "category": "Hostel",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_148",
+    "question": "What is the dress code for engineering?",
+    "keywords": [
+      "dress",
+      "code",
+      "uniform",
+      "engineering"
+    ],
+    "synonyms": [
+      "clothes"
+    ],
+    "answer": "Engineering students do not have daily uniforms; smart casuals with formal presentation attire are standard.",
+    "category": "Campus Life",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_149",
+    "question": "Is non-veg food allowed in hostel rooms?",
+    "keywords": [
+      "non-veg",
+      "food",
+      "rooms",
+      "outside"
+    ],
+    "synonyms": [
+      "meat in room"
+    ],
+    "answer": "Outside food delivery is allowed up to the main hostel security gate before curfew.",
+    "category": "Hostel Rules",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_150",
+    "question": "Are there medical doctors for female students?",
+    "keywords": [
+      "female",
+      "doctor",
+      "gynecologist",
+      "hospital"
+    ],
+    "synonyms": [
+      "lady doctor"
+    ],
+    "answer": "Yes, qualified female resident physicians and specialists are stationed at UniHospital.",
+    "category": "Medical",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_151",
+    "question": "How to get bona fide certificate?",
+    "keywords": [
+      "bonafide",
+      "certificate",
+      "ums",
+      "apply"
+    ],
+    "synonyms": [
+      "student letter"
+    ],
+    "answer": "You can generate and download instant digital Bonafide Certificates via your UMS Student Portal.",
+    "category": "Documents",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_152",
+    "question": "Can I get educational loan letter?",
+    "keywords": [
+      "loan",
+      "letter",
+      "estimate",
+      "bank"
+    ],
+    "synonyms": [
+      "fee estimate"
+    ],
+    "answer": "Yes, official fee structure estimates for bank education loans are issued instantly by the Admissions Office.",
+    "category": "Fees",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_153",
+    "question": "Does LPU offer study abroad semester exchange?",
+    "keywords": [
+      "study",
+      "abroad",
+      "semester",
+      "exchange"
+    ],
+    "synonyms": [
+      "foreign university"
+    ],
+    "answer": "LPU has MoUs with 300+ foreign universities in USA, Canada, UK, and Australia for 2+2 or semester exchange.",
+    "category": "International",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_154",
+    "question": "What is student teacher ratio at LPU?",
+    "keywords": [
+      "student",
+      "teacher",
+      "ratio",
+      "faculty"
+    ],
+    "synonyms": [
+      "mentorship"
+    ],
+    "answer": "The student-to-teacher ratio is maintained at approximately 15:1 to 20:1 across departments.",
+    "category": "Academic",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_155",
+    "question": "Can I take books home from the library?",
+    "keywords": [
+      "borrow",
+      "books",
+      "library",
+      "home"
+    ],
+    "synonyms": [
+      "rfid"
+    ],
+    "answer": "Yes, students can borrow up to 4 books for 14 days using their RFID-enabled student smart cards.",
+    "category": "Library",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_156",
+    "question": "Are music instruments provided in music club?",
+    "keywords": [
+      "music",
+      "instruments",
+      "club",
+      "studio"
+    ],
+    "synonyms": [
+      "guitar",
+      "drums"
+    ],
+    "answer": "Yes, Department of Cultural Affairs provides sound studios, guitars, drums, pianos, and synthesizers.",
+    "category": "Clubs",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_157",
+    "question": "Is swimming coaching available?",
+    "keywords": [
+      "swimming",
+      "coach",
+      "lessons",
+      "pool"
+    ],
+    "synonyms": [
+      "trainer"
+    ],
+    "answer": "Yes, certified male and female swimming coaches conduct morning and evening training sessions.",
+    "category": "Sports",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_158",
+    "question": "Can parents track student attendance?",
+    "keywords": [
+      "parent",
+      "track",
+      "attendance",
+      "portal"
+    ],
+    "synonyms": [
+      "app"
+    ],
+    "answer": "Yes, parents receive automated SMS alerts and can view real-time lecture attendance on the LPU Touch App.",
+    "category": "Attendance",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_159",
+    "question": "What is passing marks in exams?",
+    "keywords": [
+      "passing",
+      "marks",
+      "cutoff",
+      "grades"
+    ],
+    "synonyms": [
+      "minimum grade"
+    ],
+    "answer": "Passing minimum is typically 40% aggregate in internal assessments and end-term examinations combined.",
+    "category": "Academic",
+    "_sample": false
+  },
+  {
+    "id": "faq_ext_160",
+    "question": "How to contact international admissions?",
+    "keywords": [
+      "international",
+      "admissions",
+      "email",
+      "phone"
+    ],
+    "synonyms": [
+      "foreign desk"
+    ],
+    "answer": "Email: int.admissions@lpu.in | Phone/WhatsApp: +91-98759-15822.",
+    "category": "Contact",
+    "_sample": false
+  }
+]
